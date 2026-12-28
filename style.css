@@ -1,0 +1,165 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e8efff, #f5eaff);
+  min-height: 100vh;
+  padding: 25px;
+}
+
+.container {
+  max-width: 850px;
+  margin: auto;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 25px;
+  background: linear-gradient(120deg, #3158c9, #8052d9);
+  color: white;
+}
+
+.logo {
+  font-size: 40px;
+}
+
+header h1 {
+  font-size: 27px;
+  margin-bottom: 6px;
+}
+
+header p {
+  font-size: 14px;
+}
+
+main {
+  padding: 25px;
+}
+
+.welcome {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.welcome h2 {
+  color: #3158c9;
+  margin-bottom: 10px;
+}
+
+.suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.suggestions button {
+  background: #edf0ff;
+  color: #3158c9;
+  border: 1px solid #d8dfff;
+  padding: 11px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.suggestions button:hover {
+  background: #dce3ff;
+}
+
+.chat-box {
+  height: 350px;
+  overflow-y: auto;
+  background: #f8f9ff;
+  border: 1px solid #e1e4f0;
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.bot-message,
+.user-message {
+  padding: 13px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  max-width: 85%;
+  white-space: pre-wrap;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.bot-message {
+  background: #e8edff;
+  color: #222;
+}
+
+.user-message {
+  background: #3158c9;
+  color: white;
+  margin-left: auto;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.input-area input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+}
+
+.input-area button {
+  background: #3158c9;
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.input-area button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.footer {
+  text-align: center;
+  color: #888;
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+@media(max-width: 500px) {
+  body {
+    padding: 10px;
+  }
+
+  main {
+    padding: 15px;
+  }
+
+  .chat-box {
+    height: 350px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+}
